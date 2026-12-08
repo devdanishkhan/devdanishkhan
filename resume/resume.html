@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Danish Khan | Resume</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 210mm; height: 297mm; }
+  body { font-family: "Segoe UI", Roboto, Arial, sans-serif; color: #2d3748; font-size: 9.2pt; line-height: 1.45; }
+  a { color: inherit; text-decoration: none; }
+
+  .page { width: 210mm; height: 297mm; display: grid; grid-template-columns: 64mm 1fr; overflow: hidden; }
+
+  /* ================= SIDEBAR ================= */
+  .side { background: #13293d; color: #cfdbe5; padding: 16mm 7mm 12mm 9mm; display: flex; flex-direction: column; gap: 17px; }
+  .name { font-size: 24pt; font-weight: 700; line-height: 1.05; color: #fff; letter-spacing: .5px; }
+  .title { margin-top: 7px; font-size: 10.5pt; font-weight: 600; color: #63c3ef; }
+
+  .side h2 { font-size: 8.8pt; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #63c3ef;
+             padding-bottom: 5px; margin-bottom: 9px; border-bottom: 1px solid #2f4b63; }
+  .kv { margin-bottom: 8px; }
+  .kv:last-child { margin-bottom: 0; }
+  .kv .k { font-size: 7.4pt; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #8aa4b8; }
+  .kv .v { font-size: 8.8pt; color: #f1f5f9; word-break: break-word; }
+  .kv .v.small { font-size: 8.5pt; color: #cfdbe5; }
+  .side .plain { font-size: 8.8pt; color: #f1f5f9; }
+
+  /* ================= MAIN ================= */
+  .main { padding: 15mm 11mm 12mm 10mm; display: flex; flex-direction: column; gap: 15px; }
+  .main h2 { font-size: 10pt; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #13293d;
+             padding-bottom: 5px; margin-bottom: 10px; border-bottom: 1.5px solid #13293d; }
+  .summary { color: #3a4556; }
+
+  .item { margin-bottom: 12px; }
+  .item:last-child { margin-bottom: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .role { font-size: 10.3pt; font-weight: 700; color: #111827; }
+  .date { font-size: 8.4pt; font-weight: 600; color: #6b7280; white-space: nowrap; }
+  .org { font-size: 9pt; font-weight: 600; color: #1a73b5; margin-top: 1px; }
+  .link { font-size: 8.4pt; font-weight: 600; color: #1a73b5; white-space: nowrap; }
+  .stack { font-size: 8.2pt; color: #6b7280; margin: 3px 0 5px; }
+  .stack b { color: #4b5563; font-weight: 600; }
+
+  ul { padding-left: 13px; }
+  li { margin-bottom: 3px; padding-left: 2px; }
+  li:last-child { margin-bottom: 0; }
+  li::marker { color: #1a73b5; font-size: 8pt; }
+  b { font-weight: 600; color: #1f2937; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="side">
+    <div>
+      <div class="name">DANISH<br>KHAN</div>
+      <div class="title">Full Stack Developer</div>
+    </div>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="kv"><div class="k">Phone / WhatsApp</div><div class="v">+91 7024536530</div></div>
+      <div class="kv"><div class="k">Email</div><div class="v"><a href="mailto:danishkhan11506@gmail.com">danishkhan11506@gmail.com</a></div></div>
+      <div class="kv"><div class="k">GitHub</div><div class="v"><a href="https://github.com/Coder-Danish-07">github.com/Coder-Danish-07</a></div></div>
+      <!-- LINKEDIN: uncomment and add your link
+      <div class="kv"><div class="k">LinkedIn</div><div class="v"><a href="YOUR_LINKEDIN_URL">linkedin.com/in/your-id</a></div></div>
+      -->
+      <div class="kv"><div class="k">Location</div><div class="v">Dewas, Madhya Pradesh, India</div></div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="kv"><div class="k">Backend</div><div class="v small">PHP, Laravel, Python, Django, Django REST, FastAPI, REST APIs</div></div>
+      <div class="kv"><div class="k">Frontend</div><div class="v small">JavaScript, React, Vue.js, Inertia.js, PrimeVue, Bootstrap, jQuery, HTML/CSS</div></div>
+      <div class="kv"><div class="k">Databases</div><div class="v small">MySQL, PostgreSQL, SQLite, Redis</div></div>
+      <div class="kv"><div class="k">Cloud &amp; DevOps</div><div class="v small">AWS (EC2, RDS, S3, SES), Docker, Nginx, Linux, Cron Jobs</div></div>
+      <div class="kv"><div class="k">Payments &amp; Testing</div><div class="v small">Stripe Cashier, Razorpay, Playwright</div></div>
+      <div class="kv"><div class="k">Tools</div><div class="v small">Git, GitHub, Bitbucket, Postman, VS&nbsp;Code</div></div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="kv"><div class="v">M.Tech in Information Technology</div><div class="v small">Mahakal Institute of Technology</div><div class="k">Jul 2023 - Mar 2026</div></div>
+      <div class="kv"><div class="v">B.Tech in Computer Science</div><div class="v small">Shri Guru Sandipani Institute of Technology &amp; Science</div><div class="k">May 2019 - May 2023</div></div>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <div class="plain">English, Hindi</div>
+    </section>
+  </aside>
+
+  <!-- ================= MAIN ================= -->
+  <main class="main">
+    <section>
+      <h2>Profile</h2>
+      <p class="summary">
+        Full Stack Developer who builds and deploys production web applications end to end with
+        <b>Laravel</b>, <b>Django</b>, <b>React</b> and <b>Vue.js</b> on <b>AWS</b>. Experienced in multi-tenant SaaS,
+        subscription billing, AI-powered features and real-time data platforms, with a focus on clean architecture and
+        maintainable, scalable code.
+      </p>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+
+      <div class="item">
+        <div class="row"><span class="role">Software Engineer</span><span class="date">Sep 2023 - Present</span></div>
+        <div class="org">TrueFirms | IT Staff Augmentation Marketplace</div>
+        <div class="stack"><b>Stack:</b> Laravel, Django REST, React, Vue.js, Inertia.js, MySQL, Redis, TensorFlow.js, Stripe, Razorpay, AWS, Playwright</div>
+        <ul>
+          <li>Shipped <b>4 production products</b> end to end, from database design to deployment.</li>
+          <li>Developed backends with <b>Laravel</b> and <b>Django REST</b>: REST APIs, <b>multi-tenant SaaS</b>, RBAC, <b>MFA / SAML SSO</b> and Redis jobs.</li>
+          <li>Created frontends with <b>React</b>, <b>Vue.js</b>, <b>Inertia.js</b> and PrimeVue, plus admin panels with Backpack for Laravel.</li>
+          <li>Integrated <b>Stripe</b> subscriptions, a <b>Razorpay</b> wallet and AI features such as grading and resume screening.</li>
+          <li>Deployed on <b>AWS (EC2, RDS, S3, SES)</b> with cron automation, backed by <b>115 Playwright E2E tests</b>.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="row"><span class="role">Internship Trainee</span><span class="date">Nov 2022 - Apr 2023</span></div>
+        <div class="org">Brillsense Private Limited</div>
+        <ul style="margin-top:5px">
+          <li>Trained hands-on in <b>Python</b> and <b>Django</b> for back-end development with <b>MySQL</b>.</li>
+          <li>Built responsive interfaces with HTML, CSS and Bootstrap on live client projects.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="item">
+        <div class="row"><span class="role">SkillAudit.ai</span><a class="link" href="https://skillaudit.ai">skillaudit.ai</a></div>
+        <div class="stack"><b>AI Skill Assessment &amp; Career Platform</b> &middot; Django REST, React, MySQL, Redis, Razorpay</div>
+        <ul>
+          <li>Multi-tenant SaaS with company, candidate, partner and super-admin portals for hiring and career growth.</li>
+          <li>Assessment engine with <b>8 question types</b>, <b>sandboxed code execution in 5 languages</b>, voice mock interviews and webcam proctoring.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="row"><span class="role">TrueFirms</span><a class="link" href="https://www.truefirms.co">truefirms.co</a></div>
+        <div class="stack"><b>Talent Marketplace with Subscriptions</b> &middot; Laravel, Stripe Cashier, MySQL, Bootstrap, jQuery, AWS</div>
+        <ul>
+          <li>Role-based access for three user types, with <b>Stripe (Cashier)</b> recurring memberships.</li>
+          <li>Hosted on <b>EC2</b> with <b>RDS</b>, <b>S3</b> and <b>SES</b>; cron jobs automate billing checks.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="row"><span class="role">SianFocus</span><a class="link" href="https://sianfocus.com/">sianfocus.com</a></div>
+        <div class="stack"><b>Stock Market Platform (Thailand)</b> &middot; Laravel, Inertia.js, Vue.js, Backpack, PrimeVue</div>
+        <ul>
+          <li>Stock tracking and automation platform with a <b>Backpack for Laravel</b> admin panel.</li>
+          <li>Scheduled cron jobs for real-time stock updates and data syncing.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="row"><span class="role">Agents Architects</span><a class="link" href="https://agentsarchitects.ai">agentsarchitects.ai</a></div>
+        <div class="stack"><b>Company Web Platform</b> &middot; Python, Django, JavaScript, AWS (EC2, S3)</div>
+        <ul>
+          <li>Custom <b>Django</b> authentication, deployed on <b>AWS EC2</b> with <b>S3</b> storage.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>
