@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Coder-Danish-07">
+  <a href="https://github.com/devdanishkhan">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%7C+3%2B+Years+Experience;Laravel+%26+Django+Specialist;Building+Scalable+SaaS+%26+REST+APIs;AWS+Cloud+%26+DevOps+Enthusiast" alt="Typing intro" />
   </a>
 </p>
@@ -15,11 +15,11 @@
   <a href="mailto:danishkhan11506@gmail.com"><img src="https://img.shields.io/badge/Email-danishkhan11506%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/917024536530"><img src="https://img.shields.io/badge/WhatsApp-%2B91%207024536530-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <!-- 👇 RESUME: points to resume/Danish-Khan-Resume.pdf in this repo -->
-  <a href="https://github.com/Coder-Danish-07/Coder-Danish-07/blob/main/resume/Danish-Khan-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20CV-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://github.com/devdanishkhan/devdanishkhan/blob/main/resume/Danish-Khan-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20CV-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Coder-Danish-07&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=devdanishkhan&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/badge/Experience-3%2B%20Years-36BCF7?style=flat-square" alt="3+ years experience" />
   <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Full--time-3FB950?style=flat-square" alt="Open to work" />
 </p>
@@ -189,12 +189,12 @@ I care about clean architecture, maintainable code and systems that scale, from 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=Coder-Danish-07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Coder-Danish-07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=devdanishkhan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=devdanishkhan&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Coder-Danish-07&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=devdanishkhan&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
@@ -210,8 +210,8 @@ I'm always open to discussing new projects, freelance work or full-time opportun
   <a href="https://wa.me/917024536530"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="tel:+917024536530"><img src="https://img.shields.io/badge/Call-%2B91%207024536530-0E75B6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik02LjYyIDEwLjc5YTE1LjA1IDE1LjA1IDAgMCAwIDYuNTkgNi41OWwyLjItMi4yYTEgMSAwIDAgMSAxLjAxLS4yNGMxLjEyLjM3IDIuMzMuNTcgMy41OC41N2ExIDEgMCAwIDEgMSAxVjIwYTEgMSAwIDAgMS0xIDFBMTcgMTcgMCAwIDEgMyA0YTEgMSAwIDAgMSAxLTFoMy41YTEgMSAwIDAgMSAxIDFjMCAxLjI1LjIgMi40Ni41NyAzLjU4YTEgMSAwIDAgMS0uMjUgMS4wMWwtMi4yIDIuMnoiLz48L3N2Zz4=" alt="Call" /></a>
   <!-- 👇 RESUME: same link as at the top -->
-  <a href="https://github.com/Coder-Danish-07/Coder-Danish-07/blob/main/resume/Danish-Khan-Resume.pdf"><img src="https://img.shields.io/badge/Resume-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
-  <a href="https://github.com/Coder-Danish-07"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/devdanishkhan/devdanishkhan/blob/main/resume/Danish-Khan-Resume.pdf"><img src="https://img.shields.io/badge/Resume-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://github.com/devdanishkhan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <p align="center">
