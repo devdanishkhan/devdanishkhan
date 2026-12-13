@@ -56,7 +56,8 @@ I care about clean architecture, maintainable code and systems that scale, from 
 
 ## 💼 Experience
 
-**Software Engineer** · [TrueFirms](https://www.truefirms.co) (IT Staff Augmentation Marketplace) · `Sep 2023 - Present`
+**Software Engineer** · [TrueFirms](https://www.truefirms.co) (IT Staff Augmentation Marketplace) · `Mar 2025 - Present`  
+Promoted from **Associate Software Engineer** · `Sep 2023 - Feb 2025`
 
 `PHP` `Laravel` `Python` `Django` `Django REST` `React` `Vue.js` `Inertia.js` `PrimeVue` `Bootstrap` `jQuery` `MySQL` `Redis` `TensorFlow.js` `Stripe` `Razorpay` `AWS` `Playwright` `Git`
 
