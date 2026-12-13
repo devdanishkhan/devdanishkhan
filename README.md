@@ -14,8 +14,8 @@
   <a href="https://www.linkedin.com/in/danish-khan-962ba1269/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=" alt="LinkedIn" /></a>
   <a href="mailto:danishkhan11506@gmail.com"><img src="https://img.shields.io/badge/Email-danishkhan11506%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/917024536530"><img src="https://img.shields.io/badge/WhatsApp-%2B91%207024536530-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <!-- 👇 RESUME: points to resume/Danish-Khan-Resume.pdf in this repo -->
-  <a href="https://github.com/devdanishkhan/devdanishkhan/blob/main/resume/Danish-Khan-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20CV-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <!-- 👇 RESUME: opens the PDF hosted on the portfolio site (GitHub cannot preview it) -->
+  <a href="https://devdanishkhan.github.io/assets/docs/Danish-Khan-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20CV-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
 </p>
 
 <p align="center">
@@ -210,7 +210,7 @@ I'm always open to discussing new projects, freelance work or full-time opportun
   <a href="https://wa.me/917024536530"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="tel:+917024536530"><img src="https://img.shields.io/badge/Call-%2B91%207024536530-0E75B6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik02LjYyIDEwLjc5YTE1LjA1IDE1LjA1IDAgMCAwIDYuNTkgNi41OWwyLjItMi4yYTEgMSAwIDAgMSAxLjAxLS4yNGMxLjEyLjM3IDIuMzMuNTcgMy41OC41N2ExIDEgMCAwIDEgMSAxVjIwYTEgMSAwIDAgMS0xIDFBMTcgMTcgMCAwIDEgMyA0YTEgMSAwIDAgMSAxLTFoMy41YTEgMSAwIDAgMSAxIDFjMCAxLjI1LjIgMi40Ni41NyAzLjU4YTEgMSAwIDAgMS0uMjUgMS4wMWwtMi4yIDIuMnoiLz48L3N2Zz4=" alt="Call" /></a>
   <!-- 👇 RESUME: same link as at the top -->
-  <a href="https://github.com/devdanishkhan/devdanishkhan/blob/main/resume/Danish-Khan-Resume.pdf"><img src="https://img.shields.io/badge/Resume-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="https://devdanishkhan.github.io/assets/docs/Danish-Khan-Resume.pdf"><img src="https://img.shields.io/badge/Resume-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
   <a href="https://github.com/devdanishkhan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
